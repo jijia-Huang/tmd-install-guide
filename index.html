@@ -31,7 +31,8 @@ h3{font-size:23px;line-height:1.3;font-weight:900}
 .shot{position:relative;border-radius:22px;overflow:hidden;border:2px solid var(--red);line-height:0;background:#fff}
 .shot img{width:100%;height:auto}
 .shot span{position:absolute;border:5px solid var(--blue);outline:3px solid #fff;border-radius:18px;left:calc(var(--x)/869*100%);width:calc(var(--w)/869*100%);top:calc(var(--y)/var(--H)*100%);height:calc(var(--h)/var(--H)*100%)}
-.get{display:block;padding:14px;border-radius:16px;background:var(--blue);color:#fff;font-size:20px;font-weight:900;text-align:center;text-decoration:none}.get:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.first{background:var(--soft);text-align:center}.first h2{margin-bottom:10px}
+.get{display:flex;align-items:center;justify-content:center;gap:12px;max-width:440px;margin:22px auto 0;padding:20px;border-radius:99px;background:var(--ink);color:var(--bg);font-size:24px;line-height:1.2;font-weight:900;text-decoration:none}.get:focus-visible{outline:4px solid var(--blue);outline-offset:4px}
 .use{background:var(--soft)}
 .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 24px;list-style:none;margin:0;padding:0}
 .rules svg{width:100%;height:auto;border-radius:22px;background:var(--red)}
@@ -46,11 +47,16 @@ h3{font-size:23px;line-height:1.3;font-weight:900}
 <div class="phone" aria-hidden="true"><i></i><i></i><i></i><i></i><b><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#ec6a72"/><path d="M50 22v36M34 44l16 16 16-16M26 76h48" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>安裝滿貫</b><i></i></div>
 </div></header>
 
+<section class="first band"><div class="in">
+<h2>第一步：取得捷徑</h2>
+<p>請用 iPhone 點這個按鈕。</p>
+<a class="get" href="https://www.icloud.com/shortcuts/981dbe90ce474d739eadd97d8a1253ff"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>點我取得捷徑</a>
+</div></section>
+
 <section class="band"><div class="in">
-<h2>第一步：把捷徑放到主畫面</h2>
+<h2>第二步：把捷徑放到主畫面</h2>
 <ol class="steps">
-<li><div class="head"><span class="n">1</span><h3>用 iPhone 點下面按鈕，再按「加入捷徑」</h3></div>
-<a class="get" href="https://www.icloud.com/shortcuts/981dbe90ce474d739eadd97d8a1253ff">取得捷徑</a>
+<li><div class="head"><span class="n">1</span><h3>在打開的畫面按「加入捷徑」</h3></div>
 <div class="shot" style="--H:675"><img src="s1.jpg" width="869" height="675" alt="捷徑分享頁，下方有藍色的加入捷徑按鈕"><span style="--x:40;--y:542;--w:789;--h:120"></span></div></li>
 <li><div class="head"><span class="n">2</span><h3>在「捷徑」App 點這張紅色卡片</h3></div>
 <div class="shot" style="--H:465"><img src="s2.jpg" width="869" height="465" alt="所有捷徑列表，左上角是安裝滿貫 1.66.6 紅色卡片"><span style="--x:32;--y:217;--w:400;--h:243"></span></div>
@@ -63,7 +69,7 @@ h3{font-size:23px;line-height:1.3;font-weight:900}
 </ol></div></section>
 
 <section class="use band"><div class="in">
-<h2>第二步：安裝時的注意事項</h2>
+<h2>第三步：安裝時的注意事項</h2>
 <ol class="rules">
 <li><svg viewBox="0 0 300 190" role="img" aria-label="把舊遊戲刪除"><rect x="95" y="40" width="110" height="110" rx="26" fill="#fff"/><text x="150" y="107" text-anchor="middle" font-size="32" font-weight="900" fill="#2b1114">滿貫</text><circle cx="98" cy="44" r="25" fill="#2b1114"/><path d="M86 44h24" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
 <div class="head"><span class="n">1</span><h3>先刪掉舊遊戲</h3></div>

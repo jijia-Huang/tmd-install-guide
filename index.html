@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>安裝滿貫設定手冊</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="iPhone 捷徑「安裝滿貫 1.66.6」圖解設定手冊">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#2b1114;--soft:#ffe3e3;--card:#fff;--red:#ec6a72;--deep:#2b1114;--blue:#1f5eff}
+@media(prefers-color-scheme:dark){:root{--bg:#1d1113;--ink:#ffeceb;--soft:#3a1d21;--card:#2a171a}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.in{max-width:1080px;margin:auto}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(36px,7vw,52px);line-height:1.1;font-weight:900}
+h2{font-size:clamp(30px,5vw,40px);line-height:1.15;font-weight:900;margin-bottom:28px}
+h3{font-size:23px;line-height:1.3;font-weight:900}
+.hero{background:var(--red);color:var(--deep);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.hero p{font-size:20px;margin-top:14px;font-weight:700}
+.phone{justify-self:center;width:min(300px,100%);height:350px;overflow:hidden;background:#fff3ef;border:10px solid var(--deep);border-bottom:0;border-radius:44px 44px 0 0;padding:44px 22px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-content:start;position:relative}
+.phone::before{content:"";position:absolute;top:12px;left:35%;width:30%;height:16px;border-radius:9px;background:var(--deep)}
+.phone i{aspect-ratio:1;border-radius:24%;background:#f3cfca}
+.phone b{grid-column:2/4;grid-row:2/4;font-size:16px;text-align:center}
+.phone b svg{display:block;width:100%;margin-bottom:6px}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 32px;list-style:none;margin:0;padding:0}
+.steps li,.rules li{display:flex;flex-direction:column;gap:12px}
+.head{display:flex;gap:12px;align-items:center}
+.n{flex:none;width:42px;height:42px;border-radius:50%;background:var(--red);color:var(--deep);display:grid;place-items:center;font-weight:900;font-size:21px}
+.shot{position:relative;border-radius:22px;overflow:hidden;border:2px solid var(--red);line-height:0;background:#fff}
+.shot img{width:100%;height:auto}
+.shot span{position:absolute;border:5px solid var(--blue);outline:3px solid #fff;border-radius:18px;left:calc(var(--x)/869*100%);width:calc(var(--w)/869*100%);top:calc(var(--y)/var(--H)*100%);height:calc(var(--h)/var(--H)*100%)}
+.get{display:block;padding:14px;border-radius:16px;background:var(--blue);color:#fff;font-size:20px;font-weight:900;text-align:center;text-decoration:none}.get:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.use{background:var(--soft)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 24px;list-style:none;margin:0;padding:0}
+.rules svg{width:100%;height:auto;border-radius:22px;background:var(--red)}
+.path{background:var(--card);border-radius:16px;padding:14px 16px;font-weight:700}
+.path span{display:block}.path span+span::before{content:"↓ "}
+@media(max-width:760px){.steps,.rules{grid-template-columns:1fr}}
+@media(max-width:560px){.hero .in{grid-template-columns:1fr}.phone{height:350px}}
+</style></head><body>
+
+<header class="hero band"><div class="in">
+<div><h1>安裝滿貫<br>設定手冊</h1><p>設定一次，之後點一下圖示就能裝 1.66.6。</p></div>
+<div class="phone" aria-hidden="true"><i></i><i></i><i></i><i></i><b><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#ec6a72"/><path d="M50 22v36M34 44l16 16 16-16M26 76h48" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>安裝滿貫</b><i></i></div>
+</div></header>
+
+<section class="band"><div class="in">
+<h2>第一步：把捷徑放到主畫面</h2>
+<ol class="steps">
+<li><div class="head"><span class="n">1</span><h3>用 iPhone 點下面按鈕，再按「加入捷徑」</h3></div>
+<a class="get" href="https://www.icloud.com/shortcuts/981dbe90ce474d739eadd97d8a1253ff">取得捷徑</a>
+<div class="shot" style="--H:675"><img src="s1.jpg" width="869" height="675" alt="捷徑分享頁，下方有藍色的加入捷徑按鈕"><span style="--x:40;--y:542;--w:789;--h:120"></span></div></li>
+<li><div class="head"><span class="n">2</span><h3>在「捷徑」App 點這張紅色卡片</h3></div>
+<div class="shot" style="--H:465"><img src="s2.jpg" width="869" height="465" alt="所有捷徑列表，左上角是安裝滿貫 1.66.6 紅色卡片"><span style="--x:32;--y:217;--w:400;--h:243"></span></div>
+<p>點卡片的文字，不要點 ▶。▶ 會直接開始安裝。</p></li>
+<li><div class="head"><span class="n">3</span><h3>點最上面的名稱</h3></div>
+<div class="shot" style="--H:640"><img src="s3.jpg" width="869" height="640" alt="捷徑內容頁，上方是捷徑名稱和向下箭頭"><span style="--x:142;--y:18;--w:540;--h:94"></span></div></li>
+<li><div class="head"><span class="n">4</span><h3>選「加入主畫面」，再按「加入」</h3></div>
+<div class="shot" style="--H:700"><img src="s4.jpg" width="869" height="700" alt="名稱選單，中間有加入主畫面選項"><span style="--x:195;--y:438;--w:440;--h:100"></span></div>
+<p>主畫面出現圖示，就設定好了。</p></li>
+</ol></div></section>
+
+<section class="use band"><div class="in">
+<h2>第二步：安裝時的注意事項</h2>
+<ol class="rules">
+<li><svg viewBox="0 0 300 190" role="img" aria-label="把舊遊戲刪除"><rect x="95" y="40" width="110" height="110" rx="26" fill="#fff"/><text x="150" y="107" text-anchor="middle" font-size="32" font-weight="900" fill="#2b1114">滿貫</text><circle cx="98" cy="44" r="25" fill="#2b1114"/><path d="M86 44h24" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
+<div class="head"><span class="n">1</span><h3>先刪掉舊遊戲</h3></div>
+<p>長按滿貫大亨，選「移除 App」，再選「刪除 App」。刪除前，先確認你記得遊戲帳號和密碼。</p></li>
+<li><svg viewBox="0 0 300 190" role="img" aria-label="點圖示後按安裝"><rect x="50" y="38" width="200" height="114" rx="22" fill="#fff"/><path d="M50 100h200M150 100v52" stroke="#e3c4c4" stroke-width="2"/><text x="150" y="77" text-anchor="middle" font-size="21" font-weight="700" fill="#2b1114">要安裝嗎？</text><text x="100" y="133" text-anchor="middle" font-size="20" fill="#7a5a5d">取消</text><text x="200" y="133" text-anchor="middle" font-size="20" font-weight="900" fill="#1f5eff">安裝</text></svg>
+<div class="head"><span class="n">2</span><h3>點圖示，按「安裝」</h3></div>
+<p>回主畫面等它下載完。檔案約 176 MB，建議用 Wi-Fi。</p></li>
+<li><svg viewBox="0 0 300 190" role="img" aria-label="信任憑證"><path d="M150 24l58 20v44c0 40-26 64-58 78-32-14-58-38-58-78V44z" fill="#fff"/><path d="M122 92l20 21 38-42" fill="none" stroke="#1f5eff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="head"><span class="n">3</span><h3>裝好後，信任憑證</h3></div>
+<p class="path"><span>設定</span><span>一般</span><span>VPN 與裝置管理</span><span>International Games System Co., Ltd.</span><span>信任</span></p>
+<p>沒做這步，遊戲會打不開。重裝後可能要再做一次。</p></li>
+</ol></div></section>
+</body></html>
